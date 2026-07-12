@@ -1,0 +1,30 @@
+{
+  "name": "next-pr",
+  "version": "1.0.0",
+  "description": "Predict the next pull request number for a GitHub repository",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "bin": {
+    "next-pr": "./cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "github",
+    "pull-request",
+    "pr",
+    "cli"
+  ],
+  "author": "Aviv Keller <me@aviv.sh>",
+  "repository": "github:avivkeller/next-pr",
+  "license": "MIT"
+}
